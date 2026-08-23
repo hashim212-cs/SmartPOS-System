@@ -1,0 +1,6 @@
+* text=auto
+
+*.cs     diff=csharp
+*.csproj text
+*.sln    text
+*.resx   text
